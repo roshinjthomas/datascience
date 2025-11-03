@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1>Data Science Projects</h1>
+      <p>Discover experiments across machine learning, statistics, and analytics. Each project showcases real-world datasets, models, and insights.</p>
+      <a class="hero__cta" href="#projects">Explore Projects</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="projects" class="section projects">
+      <div class="section__header">
+        <span class="section__eyebrow">Portfolio</span>
+        <h2>Highlighted Work</h2>
+        <p>Interactive notebooks, predictive models, and exploratory analysis covering finance, healthcare, marketing, and more.</p>
+      </div>
+
+      <div class="projects__grid">
+        <article class="project-card">
+          <div class="project-card__badge">Classification</div>
+          <h3>Breast Cancer Diagnosis</h3>
+          <p>Predict malignant and benign tumors using the Wisconsin dataset with feature engineering and evaluation metrics.</p>
+          <ul>
+            <li><strong>Tools:</strong> R, caret, ggplot2</li>
+            <li><strong>Focus:</strong> Feature selection, ROC analysis</li>
+          </ul>
+          <div class="project-card__cta">
+            <a href="breast-cancer-wisconsin.csv" download>Dataset</a>
+            <a href="CancerPrediction.R">View Script</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__badge">Finance</div>
+          <h3>Loan Default Risk</h3>
+          <p>Compare decision trees and random forests to estimate borrower default probabilities and optimize underwriting.</p>
+          <ul>
+            <li><strong>Tools:</strong> Python, scikit-learn</li>
+            <li><strong>Focus:</strong> Model tuning, feature importance</li>
+          </ul>
+          <div class="project-card__cta">
+            <a href="loan_data.csv" download>Dataset</a>
+            <a href="LoanDefaultPrediction_Dtree_Rforest.ipynb">Notebook</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__badge">NLP</div>
+          <h3>Restaurant Review Sentiment</h3>
+          <p>Classify customer reviews using bag-of-words and Naive Bayes to surface actionable insights for hospitality brands.</p>
+          <ul>
+            <li><strong>Tools:</strong> Python, nltk, scikit-learn</li>
+            <li><strong>Focus:</strong> Text preprocessing, sentiment scoring</li>
+          </ul>
+          <div class="project-card__cta">
+            <a href="Restaurant_Reviews.tsv" download>Dataset</a>
+            <a href="RestaurantReview_Classification.ipynb">Notebook</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__badge">Forecasting</div>
+          <h3>E-Commerce Spending Model</h3>
+          <p>Predict annual customer spending leveraging linear regression and business intelligence dashboards.</p>
+          <ul>
+            <li><strong>Tools:</strong> Python, pandas, seaborn</li>
+            <li><strong>Focus:</strong> Regression diagnostics, feature engineering</li>
+          </ul>
+          <div class="project-card__cta">
+            <a href="Ecom_Customers.csv" download>Dataset</a>
+            <a href="ECommerce_LinearRegression.ipynb">Notebook</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__badge">Anomaly Detection</div>
+          <h3>Credit Card Fraud Detection</h3>
+          <p>Balance imbalanced classes to identify fraudulent transactions in near real time with ensemble models.</p>
+          <ul>
+            <li><strong>Tools:</strong> Python, imbalanced-learn</li>
+            <li><strong>Focus:</strong> Resampling strategies, model evaluation</li>
+          </ul>
+          <div class="project-card__cta">
+            <a href="Credit Card Fraud Detection.ipynb">Notebook</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__badge">Survival Analysis</div>
+          <h3>Titanic Survival Prediction</h3>
+          <p>Predict passenger survival with logistic regression, feature encoding, and cross-validation strategies.</p>
+          <ul>
+            <li><strong>Tools:</strong> Python, pandas, scikit-learn</li>
+            <li><strong>Focus:</strong> Feature engineering, model evaluation</li>
+          </ul>
+          <div class="project-card__cta">
+            <a href="titanic_train.csv" download>Dataset</a>
+            <a href="Titanic_LogisticRegression.ipynb">Notebook</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section experience">
+      <div class="section__header">
+        <span class="section__eyebrow">Expertise</span>
+        <h2>Core Skills</h2>
+        <p>From data collection to deployment, the portfolio demonstrates full lifecycle project delivery.</p>
+      </div>
+
+      <div class="experience__grid">
+        <article class="experience-card">
+          <h3>Exploratory Analysis</h3>
+          <p>Design interactive visualizations and dashboards to communicate data stories that drive strategic decisions.</p>
+        </article>
+        <article class="experience-card">
+          <h3>Machine Learning Engineering</h3>
+          <p>Build reproducible pipelines, perform feature engineering, and tune models for production readiness.</p>
+        </article>
+        <article class="experience-card">
+          <h3>Deployment &amp; Monitoring</h3>
+          <p>Containerize models, integrate APIs, and establish monitoring to ensure reliable performance.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Interested in collaborating? <a href="mailto:data.scientist@example.com">Get in touch</a>.</p>
+    <div class="footer__socials">
+      <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://medium.com" target="_blank" rel="noopener">Blog</a>
+    </div>
+  </footer>
+</body>
+</html>
